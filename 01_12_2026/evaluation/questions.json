@@ -1,0 +1,12 @@
+[
+  {"question": "Which approval controls are described by YOHO People handbook 1?", "source": "pdf/01_people_handbook.pdf"},
+  {"question": "What process does YOHO Finance standard 2 use for budget reviews?", "source": "pdf/02_finance_standard.pdf"},
+  {"question": "How does YOHO Security procedure 3 manage access and incidents?", "source": "pdf/03_security_procedure.pdf"},
+  {"question": "What service guidance is in YOHO Engineering guide 4?", "source": "pdf/04_engineering_guide.pdf"},
+  {"question": "What does YOHO Legal playbook 6 say about contract review?", "source": "pdf/06_legal_playbook.pdf"},
+  {"question": "What requirements are listed in YOHO Product framework 21?", "source": "pdf/21_product_framework.pdf"},
+  {"question": "How does YOHO Operations checklist 32 track completion?", "source": "word/32_operations_checklist.docx"},
+  {"question": "Which customer support process is in YOHO Customer Success policy 41?", "source": "csv/41_customer-success_policy_records.csv"},
+  {"question": "What does YOHO Data catalog 48 record about retention?", "source": "csv/48_data_catalog_records.csv"},
+  {"question": "What supplier controls are in YOHO Engineering guide 52?", "source": "csv/52_engineering_guide_records.csv"}
+]

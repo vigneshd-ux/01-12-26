@@ -1,0 +1,22 @@
+{
+  "dataset": "golden_20.json",
+  "external_llm_used": false,
+  "runs": [
+    {
+      "configuration": "vector_only",
+      "question_count": 20,
+      "source_hits_at_5": 20,
+      "valid_citations": 20,
+      "mean_latency_ms": 4.758341649721842,
+      "failed_sources": []
+    },
+    {
+      "configuration": "hybrid_rrf",
+      "question_count": 20,
+      "source_hits_at_5": 20,
+      "valid_citations": 20,
+      "mean_latency_ms": 9.527381250518374,
+      "failed_sources": []
+    }
+  ]
+}

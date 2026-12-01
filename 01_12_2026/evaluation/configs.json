@@ -1,0 +1,6 @@
+{
+  "vector_only": {"use_bm25": false, "use_reranker": false, "top_k": 5, "candidate_k": 50},
+  "hybrid": {"use_bm25": true, "use_reranker": false, "top_k": 5, "candidate_k": 50},
+  "vector_plus_reranker": {"use_bm25": false, "use_reranker": true, "top_k": 5, "candidate_k": 50},
+  "hybrid_plus_reranker": {"use_bm25": true, "use_reranker": true, "top_k": 5, "candidate_k": 50}
+}

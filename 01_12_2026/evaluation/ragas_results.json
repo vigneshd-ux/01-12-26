@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "error_type": "InstructorRetryException",
+  "message": "The provider returned rate-limit errors, including after a paced retry with bounded backoff. Check project model limits and retry when request capacity is available.",
+  "dataset": "evaluation/golden_20.json",
+  "question_count": 20,
+  "target_faithfulness": 0.85,
+  "metrics": ["faithfulness", "answer_relevancy", "context_precision", "context_recall"],
+  "runs": {}
+}

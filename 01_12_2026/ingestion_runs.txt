@@ -1,0 +1,2 @@
+Files: 52 | Chunks: 640 | Unchanged: 0 | Re-indexed: 52 | Time: 0.686s | Skipped files: 0
+Files: 52 | Chunks: 640 | Unchanged: 52 | Re-indexed: 0 | Time: 0.016s | Skipped files: 0
